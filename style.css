@@ -117,3 +117,15 @@ nav div a:hover{
     color: #666;
     line-height: 1.5;
 }
+.food-card p:last-child{
+    color: #fffb35;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 12px;
+}
+.food-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
