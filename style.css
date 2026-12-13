@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #fffaf5;
+    color: #333;
+}
+h1{
+    color: orange;
+    font-size: 35px;
+    margin-bottom: 0;
+}
+nav{
+    background-color: white;
+    padding: 20px;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+nav div{
+    display: flex;
+    gap: 40px;
+}
+nav div a{
+    text-decoration: none;
+    color: #333333;
+    font-weight: 600;
+}
+nav div a:hover{
+    color: orange;
+}
+.order-btn{
+    background-color: #ff6b35;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.order-btn:hover{
+    background-color: #e95420;
+}
+/* herosection */
+.hero{
+    background-color: #777;
+    min-height: 500px;
+    padding: 100px;
+    background-image: url("https://images.unsplash.com/photo-1546549032-9571cd6b27df");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    text-align: left;
+    background-blend-mode: multiply;
+}
+.hero h2{
+    font-size: 45px;
+    color: white;
+    text-shadow: 2px 2px 4px black;
+}
+.hero p {
+    font-size: 18px;
+    color: white;
+    margin-top: 20px;
+    line-height: 1.6;text-shadow: 1px 1px 3px black;
+}
+.hero-btn {
+    background-color: #ff6b35;
+    padding: 12px 25px;
+    border-radius: 6px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    display:inline-block;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+.hero-btn:hover{
+    background-color: #e95420;
+}
+
+/* Popular Food Section */
+.popular-foods{
+    background-color: #fffaf5;
+    padding: 60px 40px;  
+}
+.popular-foods h2{
+    font-size: 32px;
+    color: #333;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.food-card{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 300px;
+    margin: 0 auto;
+}
+.food-card h3{
+    font-size: 22px;
+    color: #333;
+    margin-bottom: 10px;
+}
+.food-card p{
+    font-size: 15px;
+    color: #666;
+    line-height: 1.5;
+}
