@@ -41,9 +41,12 @@ nav div a:hover{
     border-radius: 6px;
     text-decoration: none;
     font-weight: bold;
+    transition: 0.3s;
+    display: inline-block;
 }
 .order-btn:hover{
     background-color: #e95420;
+    margin-top: 15px;
 }
 /* herosection */
 .hero{
@@ -90,7 +93,11 @@ nav div a:hover{
 /* Popular Food Section */
 .popular-foods{
     background-color: #fffaf5;
-    padding: 60px 40px;  
+    padding: 80px 40px; 
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fffb35; 
 }
 .popular-foods h2{
     font-size: 32px;
@@ -101,11 +108,13 @@ nav div a:hover{
 
 .food-card{
     background-color: white;
-    padding: 20px;
+    padding: 25px;
     border-radius: 10px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     width: 300px;
     margin: 0 auto;
+    box-sizing: border-box;
+    border: 1px solid #eeeeee;
 }
 .food-card h3{
     font-size: 22px;
@@ -116,6 +125,7 @@ nav div a:hover{
     font-size: 15px;
     color: #666;
     line-height: 1.5;
+    margin-bottom: 10px;
 }
 .food-card p:last-child{
     color: #fffb35;
@@ -128,4 +138,44 @@ nav div a:hover{
     height: 200px;
     object-fit: cover;
     margin-bottom: 15px;
+    border-radius: 8px;
+}
+.food-card:hover{
+    transform : translateY(-5px) scale(1.02);
+    transition: 0.3s;
+}
+.food-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    min-height: 350px;
+
+}
+.section-description{
+    text-align: center;
+    color: #777;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+@media(max-width:600px){
+    .food-card{
+        width: 100%;
+    }
+    .food-container{
+        gap:20px;
+    }
+    .popular-foods h2{
+        font-size: 26px;
+    }
+    .section-description{
+        font-size: 14px;
+    }
+    .food-card img{
+        height: 180px;
+    }
+    .popular-foods{
+        padding: 50px 15px;
+    }
 }
